@@ -257,7 +257,6 @@ def create_markdown_file(stories_with_summaries):
     
     for i, story in enumerate(stories_with_summaries, 1):
         story['chinese_summary'] = story['chinese_summary'].replace('{%', '{ %').replace('%}', '% }')
-        
         md_content += f"## {i}. {story['chinese_title']}\n\n"
         md_content += f"**原文标题**: {story['title']}\n\n"
         md_content += f"**原文链接**: [{story['url']}]({story['url']})\n\n"
