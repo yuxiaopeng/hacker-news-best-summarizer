@@ -310,7 +310,7 @@ FinFam推出了一个仪表盘，旨在帮助消费者比较来自美国各地12
 
 Django 6.0 于 2025 年 12 月 3 日发布，带来了大量更新和一些向后不兼容的改动。它现在支持 Python 3.12、3.13 和 3.14，停止支持 Python 3.10 和 3.11，并取消了对 MariaDB 10.5 的支持。
 
-主要新特性包括内置的内容安全策略 (CSP) 支持，通过 `SECURE_CSP` 等设置和 `csp()` 上下文处理器，可以更轻松地防范内容注入攻击。Django 模板语言增加了“模板局部”（Template Partials）（`{% partialdef %}` 和 `{% partial %}`），用于封装和重用模板片段，从而增强了模块化。一个新的内置任务框架允许将 HTTP 请求-响应周期之外的工作卸载到后台工作者处理，负责任务定义、验证和排队。电子邮件处理已更新为使用 Python 现代的 `email.message.EmailMessage` API，提供了更简洁、更支持 Unicode 的接口。
+主要新特性包括内置的内容安全策略 (CSP) 支持，通过 `SECURE_CSP` 等设置和 `csp()` 上下文处理器，可以更轻松地防范内容注入攻击。Django 模板语言增加了“模板局部”（Template Partials）（`{ % partialdef % }` 和 `{ % partial % }`），用于封装和重用模板片段，从而增强了模块化。一个新的内置任务框架允许将 HTTP 请求-响应周期之外的工作卸载到后台工作者处理，负责任务定义、验证和排队。电子邮件处理已更新为使用 Python 现代的 `email.message.EmailMessage` API，提供了更简洁、更支持 Unicode 的接口。
 
 次要特性包括：管理图标采用 Font Awesome 6.7.2；增加了 PBKDF2 密码哈希器的迭代次数；新增了 GIS 功能（例如 `Rotate` 函数，MariaDB 12.0.1+ 支持 `coveredby`）；PostgreSQL 全文搜索的 `Lexeme` 表达式；以及 `StringAgg` 和 `AnyValue` 聚合函数现在可在更多数据库中使用。通过 `AsyncPaginator` 引入了异步分页。
 
